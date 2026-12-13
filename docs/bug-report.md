@@ -6,9 +6,9 @@
 
 | Mã lỗi | Tiêu đề | Quy tắc vi phạm | Mức độ đề xuất | Bằng chứng / testcase liên quan | Trạng thái |
 | :--- | :--- | :--- | :---: | :--- |:------|
-| BUG-STATIC-01 | POST `/products` không kiểm tra session đăng nhập | BR-PROD-01 | Cao | Console POST không cookie và TestNG `TC_TN_05`: sản phẩm được tạo | Open (đã xác minh runtime) |
-| BUG-STATIC-02 | Form sửa sản phẩm gửi `productId` nhưng servlet đọc `id` | BR-PROD-02 (cập nhật sản phẩm theo ID) | Cao | TestNG `TC_TN_08`, Selenium `TC_SE_07`: báo mã trùng, không cập nhật | Open (đã xác minh runtime) |
-| BUG-STATIC-03 | Điều kiện coupon dùng `subtotal`, không dùng `afterBulk` | BR-DISC-03 | Trung bình | JUnit `DiscountServiceTest.tcJu12...`: mong đợi `475000`, thực tế `427500` | Open (đã xác minh runtime) |
+| BUG-STATIC-01 | POST `/products` không kiểm tra session đăng nhập | BR-PROD-01 | Cao | Console POST không cookie và TestNG `TC_TN_05`: sản phẩm được tạo | Open |
+| BUG-STATIC-02 | Form sửa sản phẩm gửi `productId` nhưng servlet đọc `id` | BR-PROD-02 (cập nhật sản phẩm theo ID) | Cao | TestNG `TC_TN_08`, Selenium `TC_SE_07`: báo mã trùng, không cập nhật | Open  |
+| BUG-STATIC-03 | Điều kiện coupon dùng `subtotal`, không dùng `afterBulk` | BR-DISC-03 | Trung bình | JUnit `DiscountServiceTest.tcJu12...`: mong đợi `475000`, thực tế `427500` | Open  |
 
 Mức độ là phân loại đề xuất theo ảnh hưởng nghiệp vụ. `Open` nghĩa là lỗi đã được xác minh và đang chờ sửa.
 
